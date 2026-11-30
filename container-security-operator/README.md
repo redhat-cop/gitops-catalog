@@ -21,6 +21,7 @@ The current *overlays* available are for the following channels:
 * [stable-3.16](overlays/stable-3.16)
 * [stable-3.17](overlays/stable-3.17)
 * [stable-3.18](overlays/stable-3.18)
+* [stable-5.0](overlays/stable-5.0)
 
 ## Usage
 
