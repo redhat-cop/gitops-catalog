@@ -13,6 +13,7 @@ The current *overlays* available are for the following channels:
 * [stable-v1.18](operator/overlays/stable-v1.18)
 * [stable-v1.19](operator/overlays/stable-v1.19)
 * [stable-v1.20](operator/overlays/stable-v1.20)
+* [stable-v1.21](operator/overlays/stable-v1.21)
 
 ## Usage
 
