@@ -7,10 +7,7 @@ Do not use the `base` directory directly, as you will need to patch the `channel
 The current *overlays* available are for the following channels:
 
 * [stable-v1.0](operator/overlays/stable-v1.0)
-* [v1.10](operator/overlays/v1.10)
-* [v1.11](operator/overlays/v1.11)
-* [v22.9](operator/overlays/v22.9)
-* [v23.3](operator/overlays/v23.3)
+* [stable-v1.1](operator/overlays/stable-v1.1)
 
 ## Usage
 
