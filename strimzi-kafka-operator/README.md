@@ -41,6 +41,7 @@ The current *overlays* available are for the following channels:
 * [strimzi-1.1.x](operator/overlays/strimzi-1.1.x)
 * [strimzi-1.2.x](operator/overlays/strimzi-1.2.x)
 * [strimzi-1.3.x](operator/overlays/strimzi-1.3.x)
+* [strimzi-1.4.x](operator/overlays/strimzi-1.4.x)
 
 ## Usage
 
