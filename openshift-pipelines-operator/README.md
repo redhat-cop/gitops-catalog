@@ -17,6 +17,7 @@ The current *overlays* available are for the following channels:
 * [pipelines-1.22](overlays/pipelines-1.22)
 * [pipelines-1.23](overlays/pipelines-1.23)
 * [pipelines-1.24](overlays/pipelines-1.24)
+* [pipelines-1.25](overlays/pipelines-1.25)
 
 ## Usage
 
