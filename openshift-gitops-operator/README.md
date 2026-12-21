@@ -23,6 +23,7 @@ The current *overlays* available are for the following channels:
 * [gitops-1.20](operator/overlays/gitops-1.20)
 * [gitops-1.21](operator/overlays/gitops-1.21)
 * [gitops-1.22](operator/overlays/gitops-1.22)
+* [gitops-1.23](operator/overlays/gitops-1.23)
 * [latest](operator/overlays/latest)
 
 ## Usage
